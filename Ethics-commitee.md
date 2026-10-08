@@ -46,5 +46,3 @@ that is the main goal of RAG:
 - Copyright is in itself a problem with LLMs
 
 - But RAG's strong point is that you should not be able to retrieve copyrighted information unless it is in your corpus.
-
-- 
