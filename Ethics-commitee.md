@@ -21,7 +21,7 @@ that is the main goal of RAG:
 
 - can be evaluated
 
-# 4) reliability & quality
+# 4) Reliability & quality
 
 - more of a documentation project than a statistical project
 
@@ -29,7 +29,7 @@ that is the main goal of RAG:
 
 - "garbage in, garbage out"
 
-# 5) non discrimination and bias
+# 5) Non discrimination and bias
 
 - biased answer to a unprecise question
 
