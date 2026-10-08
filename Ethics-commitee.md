@@ -41,7 +41,7 @@ that is the main goal of RAG:
 
 - accountability is an open question 
 
-7) Copyright & provenance
+# 7) Copyright & provenance
 
 - Copyright is in itself a problem with LLMs
 
