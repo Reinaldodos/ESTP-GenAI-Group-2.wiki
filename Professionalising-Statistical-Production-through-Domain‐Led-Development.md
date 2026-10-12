@@ -1,5 +1,3 @@
-# Professionalising Statistical Production through Domain-Led Development
-
 Software lifecycles, quality maturity levels and a progressive approach to re-engineering
 
 ## Executive summary
